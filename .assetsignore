@@ -1,0 +1,7 @@
+wrangler.jsonc
+cloudflare-worker.js
+.assetsignore
+.git
+.gitignore
+node_modules
+__pycache__
